@@ -1,0 +1,6 @@
+{
+  "name": "Dalga",
+  "description": "Kişiselleştirilebilir bölge renkli müzik keşif, indirme, ekolayzır ve yapay zeka destekli öneri uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
